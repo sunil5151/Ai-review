@@ -1,0 +1,39 @@
+2025-04-28 10:32:09: UP
+2025-04-28 10:46:06: UP
+2025-04-28 10:46:51: UP
+2025-04-28 11:44:07:
+Direction: UP
+15 min point change: 25
+30 min point change: 40
+
+2025-04-29 09:02:50:
+Direction: UP
+15 min point change: 25
+30 min point change: 50
+
+2025-04-29 09:03:36:
+Direction: UP
+15 min point change: 25
+30 min point change: 40
+
+2025-04-29 09:04:22:
+Direction: UP
+15 min point change: 25
+30 min point change: 50
+
+2025-04-29 09:05:08:
+Direction: UP
+15 min point change: 25
+30 min point change: 40
+
+2025-04-29 09:05:53:
+Direction: UP
+15 min point change: 25
+30 min point change: 40
+
+2025-04-29 09:06:44:
+Current Price: 24252.900390625
+Direction: UP
+15 min point change: 25
+30 min point change: 50
+

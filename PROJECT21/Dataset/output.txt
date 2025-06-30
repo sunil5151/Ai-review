@@ -1,0 +1,17 @@
+HDFC Bank indicators for 2025-04-21:
+
+Close Price:       1927.10
+5-day SMA:         1876.69
+20-day SMA:        1810.85
+RSI (14):          66.17
+MACD Line:         39.4282
+MACD Signal:       27.4787
+MACD Histogram:    11.9495
+Volume:            17122447
+10-day Avg Vol:    15598166
+Volume Signal:     High
+Support (20-day):  1732.20
+Resistance (20-day):1950.70
+News Sentiment:    nan
+
+Recommendation:    BUY (high-probability signal)

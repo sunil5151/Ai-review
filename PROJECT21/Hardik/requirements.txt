@@ -1,0 +1,18 @@
+# Core dependencies
+streamlit==1.22.0
+yfinance==0.2.18
+pandas==2.0.1
+numpy==1.24.3
+
+# API integrations
+requests==2.30.0
+# openai==0.27.8  # Replaced with Google Generative AI
+google-generativeai==0.3.1
+newsapi-python==0.2.7
+
+# Visualization
+matplotlib==3.7.1
+plotly==5.14.1
+
+# Deployment
+python-dotenv==1.0.0
