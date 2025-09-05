@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@npmcli/config": "^10.4.0"
+  }
+}
